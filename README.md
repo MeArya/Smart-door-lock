@@ -107,8 +107,8 @@ RFID_Based_Locker/
 
 ## 👨‍💻 Author
 
-**Sunanda Dutta**  
-🎓 Diploma | IoT & Embedded Systems  
+**Arya Banerjee**  
+🎓 BTech | IoT & Embedded Systems  
 
 ---
 
